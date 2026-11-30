@@ -102,7 +102,7 @@ namespace Mesa_De_Partes_Sistema
                         break;
 
                     case 4:
-                        EliminarDocumento();
+                        InhabilitarDocumento();
                         break;
 
                     case 5:
@@ -236,7 +236,7 @@ namespace Mesa_De_Partes_Sistema
             Console.WriteLine("Esta persona tiene " + cantidad + " documento(s).");
         }
 
-        static void EliminarDocumento()
+        static void InhabilitarDocumento()
         {
             string dni = LeerDni("Ingrese el DNI del usuario: ");
             int cantidad = 0;
