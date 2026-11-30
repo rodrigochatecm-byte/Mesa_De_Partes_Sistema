@@ -77,7 +77,7 @@ namespace Mesa_De_Partes_Sistema
                 Console.WriteLine("1. Registrar documento");
                 Console.WriteLine("2. Buscar documento");
                 Console.WriteLine("3. Ver documentos de un DNI");
-                Console.WriteLine("4. Eliminar documento");
+                Console.WriteLine("4. Inhabilitar documento");
                 Console.WriteLine("5. Modificar documento o usuario");
                 Console.WriteLine("6. Modificar datos del oficial");
                 Console.WriteLine("7. Ver seguimiento");
@@ -256,7 +256,7 @@ namespace Mesa_De_Partes_Sistema
                 return;
             }
 
-            Console.Write("Escriba el código del documento que desea eliminar: ");
+            Console.Write("Escriba el código del documento que desea Inhabilitar: ");
             string codigo = Console.ReadLine();
 
             int posicion = -1;
@@ -397,7 +397,7 @@ namespace Mesa_De_Partes_Sistema
             Console.WriteLine("1. Registrar un documento nuevo.");
             Console.WriteLine("2. Buscar documentos por código, DNI o tipo.");
             Console.WriteLine("3. Contar los documentos registrados para un DNI.");
-            Console.WriteLine("4. Eliminar un documento eligiéndolo por su código y DNI.");
+            Console.WriteLine("4. Inhabilitar un documento eligiéndolo por su código y DNI.");
             Console.WriteLine("5. Cambiar datos del usuario o la descripción del documento.");
             Console.WriteLine("6. Cambiar los datos del oficial para próximos registros.");
             Console.WriteLine("7. Ver el seguimiento de documentos ordenado por mes.");
